@@ -42,15 +42,6 @@ L'estensione opera completamente lato client, senza inviare dati a server estern
    ```bash
    git clone https://github.com/tuoUsername/tech-detector-pro.git
    ```
-2. Installa le dipendenze Python:
-   ```bash
-   pip install Pillow
-   ```
-3. Genera l'estensione:
-   ```bash
-   python build_extension.py
-   ```
-4. Segui i passaggi 3-6 dell'installazione manuale sopra descritta
 
 ## Architettura
 
@@ -297,23 +288,8 @@ Tech Detector Pro è in grado di identificare un'ampia gamma di tecnologie, sudd
 
 Per sviluppare Tech Detector Pro, avrai bisogno di:
 
-1. **Python 3.6+** con la libreria Pillow installata
-2. **Google Chrome** per testare l'estensione
-3. Un editor di codice (consigliato Visual Studio Code)
-
-### Generazione dell'estensione
-
-Il file `build_extension.py` è responsabile della generazione di tutti i file necessari per l'estensione:
-
-```python
-python build_extension.py
-```
-
-Questo script:
-1. Crea la struttura delle directory necessaria
-2. Genera le icone dell'estensione in diverse dimensioni
-3. Crea il file manifest.json con la configurazione dell'estensione
-4. Genera i file HTML e JavaScript necessari
+1. **Google Chrome** per testare l'estensione
+2. Un editor di codice (consigliato Visual Studio Code)
 
 ### Modifica degli algoritmi di rilevamento
 
